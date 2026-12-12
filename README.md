@@ -1,5 +1,7 @@
 # Embalses automático
 
+[![On GitHub's Eye View](https://img.shields.io/badge/on-GitHub's_Eye_View-39d0ff)](https://johnnythetank.github.io/githubs-eye-view/#layers=spain-reservoirs)
+
 Actualiza cada semana los datos de los tres gráficos de embalses de Datawrapper a partir de los
 boletines del Ministerio para la Transición Ecológica (MITECO). Lo ejecuta GitHub Actions los
 **martes a las 15:00 UTC** (17:00 en Madrid en verano, 16:00 en invierno) y, como respaldo por si
